@@ -90,3 +90,5 @@ addpath(genpath(fullfile(pwd, 'VBA_04122024')));
 ```
 
 Keep the current folder at the repository root when executing the scripts, since many input and output paths are relative to that directory.
+
+<em>Repository created and edited by K. Barc.</em>
